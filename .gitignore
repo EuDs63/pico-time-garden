@@ -1,0 +1,11 @@
+build/
+*.apk
+*.idsig
+*.p12
+*.keystore
+.tools/
+assets/glyphs.bin
+*.exe
+*.o
+*.obj
+__pycache__/
